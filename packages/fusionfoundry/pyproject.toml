@@ -7,7 +7,9 @@ authors = [
     { name = "aidan138", email = "126530615+aidan138@users.noreply.github.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "torch>=2.10.0",
+]
 
 [project.scripts]
 fusionfoundry = "fusionfoundry:main"
