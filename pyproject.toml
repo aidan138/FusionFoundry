@@ -7,4 +7,5 @@ members = [
 dev = [
     "matplotlib>=3.10.8",
     "pandas>=3.0.1",
+    "scipy>=1.17.1",
 ]
